@@ -1,0 +1,3 @@
+# RAG source documents (PDF/Markdown)
+# Add UNZA, CBU, and scholarship guides here before running:
+#   python scripts/ingest_documents.py

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#167d8d" id="theme-color-meta">
+    <title>HELSB loan checker - PathStep</title>
+    <script>
+        (() => {
+            const saved = localStorage.getItem("pathstep-theme");
+            const theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.dataset.theme = theme;
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css?v=teal2">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f1c2e%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial,sans-serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%235fb3c0%27%3EPS%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    {% include "includes/navbar.html" %}
+
+    <main class="helsb-page">
+        <section id="helsb" class="section helsb-section">
+            <div class="container">
+                <header class="helsb-header">
+                    <p class="results-kicker">Your funding</p>
+                    <h1>HELSB loan eligibility checker</h1>
+                    <p class="section-lead">
+                        Answer a few questions for an advisory readiness check before you apply on the
+                        <a href="https://helsb.gov.zm/" target="_blank" rel="noopener noreferrer">official HELSB portal</a>.
+                    </p>
+                    <a class="helsb-official"
+                       href="https://helsb.gov.zm/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <img class="helsb-logo"
+                             src="/static/images/ui/helsb-logo.png"
+                             alt=""
+                             width="80"
+                             height="80">
+                        <span class="helsb-official-copy">
+                            <span class="helsb-official-name">Higher Education Loans and Scholarships Board</span>
+                            <span class="helsb-official-cta">Visit helsb.gov.zm</span>
+                        </span>
+                    </a>
+                </header>
+
+                <div class="helsb-stack">
+                <ol class="helsb-criteria">
+                    <li class="manual-panel">
+                        <span class="helsb-criteria-num" aria-hidden="true">01</span>
+                        <div>
+                            <h2>Zambian citizen</h2>
+                            <p>Loans typically require Zambian citizenship.</p>
+                        </div>
+                    </li>
+                    <li class="manual-panel">
+                        <span class="helsb-criteria-num" aria-hidden="true">02</span>
+                        <div>
+                            <h2>Five O-Level credits</h2>
+                            <p>Including English at grade 6 or better.</p>
+                        </div>
+                    </li>
+                    <li class="manual-panel">
+                        <span class="helsb-criteria-num" aria-hidden="true">03</span>
+                        <div>
+                            <h2>Admission offer</h2>
+                            <p>From a recognized higher education institution.</p>
+                        </div>
+                    </li>
+                    <li class="manual-panel">
+                        <span class="helsb-criteria-num" aria-hidden="true">04</span>
+                        <div>
+                            <h2>No comparable funding</h2>
+                            <p>Existing similar support usually blocks a new loan.</p>
+                        </div>
+                    </li>
+                </ol>
+
+                <form id="helsb-form" class="helsb-form">
+                    <section class="manual-panel helsb-card" aria-labelledby="helsb-checker-title">
+                        <p class="manual-panel-kicker">Checker</p>
+                        <h3 class="matches-panel-title" id="helsb-checker-title">Check your readiness</h3>
+                        <div class="helsb-body row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label" for="helsb-citizen">Zambian citizen?</label>
+                                <select class="form-select" id="helsb-citizen" required>
+                                    <option value="true" selected>Yes</option>
+                                    <option value="false">No</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="helsb-admission">Admission / offer letter?</label>
+                                <select class="form-select" id="helsb-admission" required>
+                                    <option value="true">Yes</option>
+                                    <option value="false" selected>Not yet</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="helsb-institution">Institution</label>
+                                <select class="form-select" id="helsb-institution" required>
+                                    <option value="">Select university…</option>
+                                    {% for name in helsb_institutions %}
+                                    <option value="{{ name }}">{{ name }}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label" for="helsb-credits">O-Level credits (≤ grade 6)</label>
+                                <input type="number" class="form-control" id="helsb-credits" min="0" max="15" value="5" required>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label" for="helsb-english">English grade (1–9)</label>
+                                <input type="number" class="form-control" id="helsb-english" min="1" max="9" value="4" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="helsb-income">Household income band</label>
+                                <select class="form-select" id="helsb-income" required>
+                                    <option value="low">Low</option>
+                                    <option value="medium" selected>Medium</option>
+                                    <option value="high">High</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="helsb-funded">Already have comparable funding?</label>
+                                <select class="form-select" id="helsb-funded" required>
+                                    <option value="false" selected>No</option>
+                                    <option value="true">Yes</option>
+                                </select>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="manual-submit-bar helsb-actions">
+                        <p class="helsb-note mb-0">
+                            This check is advisory only -
+                            <a href="https://helsb.gov.zm/" target="_blank" rel="noopener noreferrer">confirm requirements on the official HELSB site</a>.
+                        </p>
+                        <button type="submit" class="btn btn-cta">Check eligibility</button>
+                    </div>
+                    <div id="helsb-result" class="helsb-result d-none" aria-live="polite"></div>
+                </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>PathStep 2026. Recommendations are advisory; verify with institutions and HELSB.</p>
+            <nav class="footer-links" aria-label="Policies">
+                <a href="/helsb">HELSB checker</a>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+                <a href="/disclaimer">Disclaimer</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/js/app.js?v=chat-type"></script>
+</body>
+</html>

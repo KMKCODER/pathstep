@@ -1,0 +1,1204 @@
+[
+  {
+    "career": "Medical Doctor",
+    "career_field": "Health",
+    "description": "Diagnose and treat patients in hospitals and clinics.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "2",
+      "Chemistry": "2",
+      "Mathematics": "4",
+      "Physics": "4"
+    },
+    "subjects_required": [
+      "Biology",
+      "Chemistry",
+      "English",
+      "Mathematics",
+      "Physics"
+    ],
+    "interests": [
+      "Helping people",
+      "Health",
+      "Science"
+    ],
+    "institutions": [
+      "UNZA",
+      "LMMU"
+    ],
+    "minimum_grade": "5 Credits including English, Biology, and Chemistry at grade 6 or better",
+    "scholarships": [
+      "Government Bursary",
+      "HELSB"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K15,000 – K45,000 / month",
+    "salary_note": "Public-sector doctors start lower; specialists and private practice earn more.",
+    "image_url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Doctor reviewing patient care"
+  },
+  {
+    "career": "Clinical Officer",
+    "career_field": "Health",
+    "description": "Provide primary healthcare and clinical services in health centres.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "2",
+      "Chemistry": "2",
+      "Mathematics": "5"
+    },
+    "subjects_required": [
+      "Biology",
+      "Chemistry",
+      "English"
+    ],
+    "interests": [
+      "Helping people",
+      "Health"
+    ],
+    "institutions": [
+      "UNZA",
+      "Mulungushi",
+      "LMMU"
+    ],
+    "minimum_grade": "5 Credits including English, Biology, and Chemistry",
+    "scholarships": [
+      "Government Bursary"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,000 – K15,000 / month",
+    "salary_note": "Typical government and mission-facility bands for early career.",
+    "image_url": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Clinician in a health facility"
+  },
+  {
+    "career": "Pharmacist",
+    "career_field": "Health",
+    "description": "Dispense medicines and advise patients on safe drug use.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "3",
+      "Chemistry": "2",
+      "Mathematics": "4"
+    },
+    "subjects_required": [
+      "Biology",
+      "Chemistry",
+      "English",
+      "Mathematics"
+    ],
+    "interests": [
+      "Health",
+      "Science"
+    ],
+    "institutions": [
+      "UNZA",
+      "LMMU"
+    ],
+    "minimum_grade": "5 Credits including English, Biology, and Chemistry",
+    "scholarships": [
+      "Government Bursary",
+      "HELSB"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K8,000 – K20,000 / month",
+    "salary_note": "Hospital, retail, and industry roles vary widely.",
+    "image_url": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Pharmacy and medicines"
+  },
+  {
+    "career": "Software Engineer",
+    "career_field": "Engineering",
+    "description": "Design, build, and maintain software applications and systems.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "3",
+      "Physics": "4"
+    },
+    "subjects_required": [
+      "English",
+      "Mathematics"
+    ],
+    "interests": [
+      "Technology",
+      "Problem solving"
+    ],
+    "institutions": [
+      "UNZA",
+      "CBU",
+      "Mulungushi"
+    ],
+    "minimum_grade": "5 Credits including English and Mathematics",
+    "scholarships": [
+      "Government Bursary",
+      "HELSB"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K8,000 – K25,000 / month",
+    "salary_note": "Private tech and fintech roles often pay above public-sector averages.",
+    "image_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Software development workspace"
+  },
+  {
+    "career": "Civil Engineer",
+    "career_field": "Engineering",
+    "description": "Design and oversee construction of infrastructure such as roads and bridges.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "2",
+      "Physics": "3",
+      "Chemistry": "5"
+    },
+    "subjects_required": [
+      "English",
+      "Mathematics",
+      "Physics"
+    ],
+    "interests": [
+      "Engineering",
+      "Building",
+      "Problem solving"
+    ],
+    "institutions": [
+      "UNZA",
+      "CBU"
+    ],
+    "minimum_grade": "5 Credits including English, Mathematics, and Physics",
+    "scholarships": [
+      "Government Bursary"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K7,000 – K22,000 / month",
+    "salary_note": "Project and consultancy work can exceed entry government pay.",
+    "image_url": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Civil engineering and construction"
+  },
+  {
+    "career": "Electrical Engineer",
+    "career_field": "Engineering",
+    "description": "Design electrical systems for power, communications, and electronics.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "2",
+      "Physics": "2"
+    },
+    "subjects_required": [
+      "English",
+      "Mathematics",
+      "Physics"
+    ],
+    "interests": [
+      "Engineering",
+      "Technology"
+    ],
+    "institutions": [
+      "UNZA",
+      "CBU"
+    ],
+    "minimum_grade": "5 Credits including English, Mathematics, and Physics",
+    "scholarships": [
+      "Government Bursary",
+      "HELSB"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K7,000 – K22,000 / month",
+    "salary_note": "Utilities, mining, and telecoms are common employers.",
+    "image_url": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Electrical power systems"
+  },
+  {
+    "career": "Accountant",
+    "career_field": "Business",
+    "description": "Manage financial records, audits, and reporting for organisations.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "4",
+      "Accounts": "4",
+      "Commerce": "5"
+    },
+    "subjects_required": [
+      "English",
+      "Mathematics"
+    ],
+    "interests": [
+      "Business",
+      "Finance"
+    ],
+    "institutions": [
+      "UNZA",
+      "ZCAS",
+      "Mulungushi"
+    ],
+    "minimum_grade": "5 Credits including English and Mathematics",
+    "scholarships": [
+      "Government Bursary"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K5,000 – K18,000 / month",
+    "salary_note": "Chartered progression and private firms raise earnings over time.",
+    "image_url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Accounting and financial records"
+  },
+  {
+    "career": "Business Manager",
+    "career_field": "Business",
+    "description": "Lead teams and manage operations in business organisations.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "5",
+      "Commerce": "4"
+    },
+    "subjects_required": [
+      "English",
+      "Mathematics"
+    ],
+    "interests": [
+      "Business",
+      "Leadership"
+    ],
+    "institutions": [
+      "UNZA",
+      "CBU",
+      "Mulungushi"
+    ],
+    "minimum_grade": "5 Credits including English",
+    "scholarships": [
+      "Government Bursary",
+      "HELSB"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,000 – K20,000 / month",
+    "salary_note": "Depends heavily on industry, company size, and experience.",
+    "image_url": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Business team leadership"
+  },
+  {
+    "career": "Economist",
+    "career_field": "Business",
+    "description": "Analyse economic data and advise on policy and business decisions.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "3",
+      "Economics": "4"
+    },
+    "subjects_required": [
+      "English",
+      "Mathematics"
+    ],
+    "interests": [
+      "Business",
+      "Economics",
+      "Finance",
+      "Policy"
+    ],
+    "institutions": [
+      "UNZA",
+      "CBU"
+    ],
+    "minimum_grade": "5 Credits including English and Mathematics",
+    "scholarships": [
+      "Government Bursary"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,000 – K18,000 / month",
+    "salary_note": "Government, research, and banking roles differ in pay bands.",
+    "image_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Economic data and analysis"
+  },
+  {
+    "career": "Teacher (Secondary)",
+    "career_field": "Education",
+    "description": "Teach secondary school subjects and mentor learners.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "5"
+    },
+    "subjects_required": [
+      "English"
+    ],
+    "interests": [
+      "Teaching",
+      "Helping people"
+    ],
+    "institutions": [
+      "UNZA",
+      "Mulungushi",
+      "KNU"
+    ],
+    "minimum_grade": "5 Credits including English",
+    "scholarships": [
+      "Government Bursary"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K4,000 – K12,000 / month",
+    "salary_note": "Government Teaching Service scales; private schools may differ.",
+    "image_url": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Secondary school classroom"
+  },
+  {
+    "career": "Agricultural Officer",
+    "career_field": "Agriculture",
+    "description": "Advise farmers on crop production, livestock, and sustainable farming.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "4",
+      "Chemistry": "5",
+      "Mathematics": "5"
+    },
+    "subjects_required": [
+      "English",
+      "Biology"
+    ],
+    "interests": [
+      "Agriculture",
+      "Science",
+      "Environment"
+    ],
+    "institutions": [
+      "UNZA",
+      "Mulungushi"
+    ],
+    "minimum_grade": "5 Credits including English and Biology",
+    "scholarships": [
+      "Government Bursary"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K4,500 – K14,000 / month",
+    "salary_note": "Extension and agribusiness roles vary by employer.",
+    "image_url": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Agriculture and farming"
+  },
+  {
+    "career": "Lawyer",
+    "career_field": "Legal",
+    "description": "Represent clients and advise on legal matters in courts and firms.",
+    "required_subjects": {
+      "English": "3",
+      "History": "4",
+      "Civic Education": "4"
+    },
+    "subjects_required": [
+      "English"
+    ],
+    "interests": [
+      "Law",
+      "Policy",
+      "Justice"
+    ],
+    "institutions": [
+      "UNZA",
+      "UNILUS"
+    ],
+    "minimum_grade": "5 Credits including English at grade 4 or better",
+    "scholarships": [
+      "Government Bursary",
+      "HELSB"
+    ],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,000 – K25,000 / month",
+    "salary_note": "Private practice and corporate counsel can earn significantly more with experience.",
+    "image_url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Legal books and law practice"
+  },
+  {
+    "career": "Registered Nurse",
+    "career_field": "Health",
+    "description": "Provide nursing care, patient education, and clinical support in hospitals and clinics.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "4",
+      "Mathematics": "6"
+    },
+    "subjects_required": ["English", "Biology"],
+    "interests": ["Helping people", "Health"],
+    "institutions": ["LMMU", "UNZA", "LAMU"],
+    "minimum_grade": "5 Credits including English and a science subject",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K4,500 – K14,000 / month",
+    "salary_note": "Public-sector nursing scales; private hospitals may pay more.",
+    "image_url": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Nurse providing patient care"
+  },
+  {
+    "career": "Dentist",
+    "career_field": "Health",
+    "description": "Diagnose and treat oral health conditions in clinics and hospitals.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "2",
+      "Chemistry": "2",
+      "Mathematics": "4",
+      "Physics": "4"
+    },
+    "subjects_required": ["English", "Biology", "Chemistry"],
+    "interests": ["Helping people", "Health", "Science"],
+    "institutions": ["UNZA", "LMMU"],
+    "minimum_grade": "Strong science credits including Biology and Chemistry",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K12,000 – K40,000 / month",
+    "salary_note": "Private practice often exceeds public-sector starting pay.",
+    "image_url": "https://images.unsplash.com/photo-1606811971618-4486a89e44b9?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Dental clinic treatment"
+  },
+  {
+    "career": "Biomedical Scientist",
+    "career_field": "Health",
+    "description": "Run laboratory tests that support diagnosis and treatment.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "3",
+      "Chemistry": "3",
+      "Mathematics": "4"
+    },
+    "subjects_required": ["English", "Biology", "Chemistry"],
+    "interests": ["Health", "Science"],
+    "institutions": ["UNZA", "LMMU", "CBU"],
+    "minimum_grade": "Credits in English, Biology, and Chemistry",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,000 – K18,000 / month",
+    "salary_note": "Hospital, research, and private lab pay bands differ.",
+    "image_url": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Laboratory scientist at work"
+  },
+  {
+    "career": "Environmental Health Officer",
+    "career_field": "Health",
+    "description": "Inspect food, water, and workplaces to protect community health.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "4",
+      "Chemistry": "5",
+      "Mathematics": "5"
+    },
+    "subjects_required": ["English", "Biology"],
+    "interests": ["Health", "Environment", "Science"],
+    "institutions": ["UNZA", "LMMU", "Mulungushi"],
+    "minimum_grade": "5 Credits including English and Biology",
+    "scholarships": ["Government Bursary"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K5,000 – K15,000 / month",
+    "salary_note": "Local authority and ministry posts follow government scales.",
+    "image_url": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Public health inspection"
+  },
+  {
+    "career": "Radiographer",
+    "career_field": "Health",
+    "description": "Produce medical images that help doctors diagnose illness and injury.",
+    "required_subjects": {
+      "English": "4",
+      "Physics": "4",
+      "Biology": "4",
+      "Mathematics": "5"
+    },
+    "subjects_required": ["English", "Physics", "Biology"],
+    "interests": ["Health", "Science", "Technology"],
+    "institutions": ["LMMU", "LAMU"],
+    "minimum_grade": "Credits in English, Physics, and Biology",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,000 – K16,000 / month",
+    "salary_note": "Public hospitals and private imaging centres differ in pay.",
+    "image_url": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Medical imaging equipment"
+  },
+  {
+    "career": "Physiotherapist",
+    "career_field": "Health",
+    "description": "Help patients recover movement and manage pain after injury or illness.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "3",
+      "Physics": "5",
+      "Mathematics": "5"
+    },
+    "subjects_required": ["English", "Biology"],
+    "interests": ["Helping people", "Health"],
+    "institutions": ["LMMU", "UNZA"],
+    "minimum_grade": "Credits including English and Biology",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K5,500 – K16,000 / month",
+    "salary_note": "Private clinics and sports teams may pay above public scales.",
+    "image_url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Physiotherapy session"
+  },
+  {
+    "career": "Mechanical Engineer",
+    "career_field": "Engineering",
+    "description": "Design and maintain machines, plant, and mechanical systems.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "2",
+      "Physics": "3",
+      "Chemistry": "5"
+    },
+    "subjects_required": ["English", "Mathematics", "Physics"],
+    "interests": ["Engineering", "Problem solving"],
+    "institutions": ["UNZA", "CBU"],
+    "minimum_grade": "5 Credits including English, Mathematics, and Physics",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K7,000 – K22,000 / month",
+    "salary_note": "Mining and manufacturing roles often pay above entry government bands.",
+    "image_url": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Mechanical engineering workshop"
+  },
+  {
+    "career": "Mining Engineer",
+    "career_field": "Engineering",
+    "description": "Plan and supervise safe extraction of minerals in Zambia’s mines.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "2",
+      "Physics": "3",
+      "Chemistry": "4"
+    },
+    "subjects_required": ["English", "Mathematics", "Physics"],
+    "interests": ["Engineering", "Environment", "Problem solving"],
+    "institutions": ["CBU", "UNZA"],
+    "minimum_grade": "Strong credits in Mathematics and physical sciences",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K10,000 – K35,000 / month",
+    "salary_note": "Copperbelt mining houses typically pay above public-sector averages.",
+    "image_url": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Mining and heavy industry"
+  },
+  {
+    "career": "Quantity Surveyor",
+    "career_field": "Engineering",
+    "description": "Estimate construction costs and manage project budgets.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "3",
+      "Physics": "5",
+      "Geography": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Engineering", "Building", "Business"],
+    "institutions": ["CBU", "UNZA"],
+    "minimum_grade": "5 Credits including English and Mathematics",
+    "scholarships": ["Government Bursary"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K7,000 – K20,000 / month",
+    "salary_note": "Consultancy and contractor roles vary with project size.",
+    "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Construction cost planning"
+  },
+  {
+    "career": "Architect",
+    "career_field": "Engineering",
+    "description": "Design buildings and guide construction from concept to site. In Zambia the usual first degree is a five-year Bachelor of Architecture, then internship and a ZIA professional exam before you can register.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "3",
+      "Physics": "4"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Building", "Art", "Engineering", "Design"],
+    "institutions": ["CBU", "ICU"],
+    "minimum_grade": "5 Credits including English, Mathematics, and one science (Science, Physical Science, Physics, or Chemistry). Art or Technical Drawing can help but is not required.",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K7,000 – K25,000 / month",
+    "salary_note": "Private practice income grows with registration and portfolio.",
+    "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Architectural drawings and models"
+  },
+  {
+    "career": "Banker",
+    "career_field": "Business",
+    "description": "Deliver banking services, credit analysis, and customer finance products.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "4",
+      "Accounts": "4",
+      "Commerce": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Business", "Finance"],
+    "institutions": ["UNZA", "ZCAS", "UNILUS"],
+    "minimum_grade": "Credits in English and Mathematics; Accounts is an advantage",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,000 – K20,000 / month",
+    "salary_note": "Commercial banks and microfinance houses differ widely.",
+    "image_url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Banking and finance"
+  },
+  {
+    "career": "Human Resource Manager",
+    "career_field": "Business",
+    "description": "Recruit, develop, and support people in organisations.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "6",
+      "Civic Education": "5"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Business", "Leadership", "Helping people"],
+    "institutions": ["UNZA", "Mulungushi", "Cavendish"],
+    "minimum_grade": "5 Credits including English",
+    "scholarships": ["Government Bursary"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,000 – K18,000 / month",
+    "salary_note": "Corporate and NGO pay bands vary with organisation size.",
+    "image_url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Human resource meeting"
+  },
+  {
+    "career": "Auditor",
+    "career_field": "Business",
+    "description": "Examine accounts and controls to give assurance on financial reports.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "4",
+      "Accounts": "3",
+      "Commerce": "5"
+    },
+    "subjects_required": ["English", "Mathematics", "Accounts"],
+    "interests": ["Business", "Finance"],
+    "institutions": ["ZCAS", "UNZA", "CBU"],
+    "minimum_grade": "Credits in English, Mathematics, and Accounts",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K7,000 – K22,000 / month",
+    "salary_note": "Audit firms and internal audit units differ in starting pay.",
+    "image_url": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Audit and financial review"
+  },
+  {
+    "career": "Primary Teacher",
+    "career_field": "Education",
+    "description": "Teach foundational literacy, numeracy, and life skills in primary schools.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "6"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Teaching", "Helping people"],
+    "institutions": ["Chalimbana", "KNU", "Mukuba"],
+    "minimum_grade": "Credits including English; Mathematics is an advantage",
+    "scholarships": ["Government Bursary"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K4,000 – K10,000 / month",
+    "salary_note": "Teaching Service Commission scales; private schools may differ.",
+    "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Primary school classroom"
+  },
+  {
+    "career": "Veterinary Doctor",
+    "career_field": "Agriculture",
+    "description": "Treat animals and support livestock health for farmers and clinics.",
+    "required_subjects": {
+      "English": "4",
+      "Biology": "2",
+      "Chemistry": "3",
+      "Mathematics": "4"
+    },
+    "subjects_required": ["English", "Biology", "Chemistry"],
+    "interests": ["Agriculture", "Science", "Helping people"],
+    "institutions": ["UNZA", "Mulungushi"],
+    "minimum_grade": "Strong science credits including Biology and Chemistry",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K7,000 – K22,000 / month",
+    "salary_note": "Government vet services and private practice differ in pay.",
+    "image_url": "https://images.unsplash.com/photo-1559190394-df5a28aab0c6?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Veterinary care for animals"
+  },
+  {
+    "career": "Agribusiness Manager",
+    "career_field": "Agriculture",
+    "description": "Run farms, cooperatives, and agri-value chains as businesses.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "5",
+      "Agricultural Science": "4",
+      "Biology": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Agriculture", "Business"],
+    "institutions": ["Mulungushi", "UNZA", "KMU"],
+    "minimum_grade": "Credits including English; Agricultural Science is an advantage",
+    "scholarships": ["Government Bursary"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K5,000 – K16,000 / month",
+    "salary_note": "Agribusiness firms and NGOs vary with crop and market.",
+    "image_url": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Agribusiness and farming"
+  },
+  {
+    "career": "Journalist",
+    "career_field": "Media",
+    "description": "Report news and tell public stories for radio, TV, print, and digital media. In Zambia, first degrees include UNZA Media and Journalism Studies; diploma and degree routes also run at ZAMCOM and other listed universities.",
+    "required_subjects": {
+      "English": "6",
+      "Literature in English": "5",
+      "Civic Education": "5"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Media & Communications", "Writing", "Journalism", "Policy"],
+    "institutions": ["UNZA", "Mulungushi", "ZAMCOM", "ICU", "Rusangu"],
+    "minimum_grade": "UNZA humanities publishes five credits including English, with one other subject an Art. Literature or Civic Education helps. Confirm the current advert - PathStep does not use official cut-offs.",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K4,500 – K15,000 / month",
+    "salary_note": "Newsrooms, freelancing, and corporate communications differ widely.",
+    "image_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Journalism and news reporting"
+  },
+  {
+    "career": "Geologist",
+    "career_field": "Natural Sciences",
+    "description": "Study rocks, minerals, and land to support mining and water projects.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "3",
+      "Physics": "4",
+      "Chemistry": "4",
+      "Geography": "4"
+    },
+    "subjects_required": ["English", "Mathematics", "Geography"],
+    "interests": ["Science", "Environment", "Engineering"],
+    "institutions": ["UNZA", "CBU"],
+    "minimum_grade": "Credits in Mathematics and sciences; Geography is an advantage",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K8,000 – K28,000 / month",
+    "salary_note": "Mining companies typically pay above academic starting posts.",
+    "image_url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Geology and mineral exploration"
+  },
+  {
+    "career": "Social Worker",
+    "career_field": "Social Sciences",
+    "description": "Support families and communities with counselling and social services.",
+    "required_subjects": {
+      "English": "4",
+      "Civic Education": "4",
+      "Religious Education": "6"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Helping people", "Policy"],
+    "institutions": ["UNZA", "Mulungushi", "KNU"],
+    "minimum_grade": "5 Credits including English",
+    "scholarships": ["Government Bursary"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K4,500 – K12,000 / month",
+    "salary_note": "Government, church, and NGO employers use different scales.",
+    "image_url": "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Community social support"
+  },
+  {
+    "career": "Statistician",
+    "career_field": "Natural Sciences",
+    "description": "Collect and analyse data for government, research, and business decisions.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "2",
+      "Additional Mathematics": "4",
+      "Economics": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Science", "Finance", "Problem solving"],
+    "institutions": ["UNZA", "CBU", "Mulungushi"],
+    "minimum_grade": "Strong Mathematics; Additional Mathematics is an advantage",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,500 – K20,000 / month",
+    "salary_note": "Statistical offices, banks, and research firms differ in pay.",
+    "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Data analysis and statistics"
+  },
+  {
+    "career": "Cyber Security Specialist",
+    "career_field": "Technology",
+    "description": "Protect networks, systems, and data from cyber attacks in government, banks, and telecoms.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "3",
+      "Computer Studies": "5",
+      "Physics": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Technology", "Problem solving"],
+    "institutions": ["UNZA", "CBU", "UNILUS", "Cavendish"],
+    "minimum_grade": "5 Credits including English and Mathematics; Computer Studies is an advantage",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K8,000 – K28,000 / month",
+    "salary_note": "Banks, telecoms, and consulting firms often pay above public-sector ICT scales.",
+    "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Cyber security and digital protection"
+  },
+  {
+    "career": "Information Technology Specialist",
+    "career_field": "Technology",
+    "description": "Plan, build, and manage organisation ICT systems, software, and digital services.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "4",
+      "Computer Studies": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Technology", "Problem solving"],
+    "institutions": ["UNZA", "CBU", "UNILUS", "ZCAS", "Northrise", "ICU"],
+    "minimum_grade": "5 Credits including English and Mathematics",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,500 – K22,000 / month",
+    "salary_note": "Private ICT and NGO roles often pay above entry government bands.",
+    "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Information technology systems"
+  },
+  {
+    "career": "Network Engineer",
+    "career_field": "Technology",
+    "description": "Design and maintain computer networks for internet, voice, and enterprise connectivity.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "3",
+      "Physics": "4",
+      "Computer Studies": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Technology", "Engineering", "Problem solving"],
+    "institutions": ["CBU", "UNZA", "UNILUS"],
+    "minimum_grade": "5 Credits including English and Mathematics; Physics or Computer Studies helps",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K7,000 – K24,000 / month",
+    "salary_note": "Telecoms and internet service providers are common employers.",
+    "image_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a2?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Network engineering and connectivity"
+  },
+  {
+    "career": "IT Support Specialist",
+    "career_field": "Technology",
+    "description": "Help users fix hardware, software, and account problems and keep office systems running.",
+    "required_subjects": {
+      "English": "5",
+      "Mathematics": "5",
+      "Computer Studies": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Technology", "Helping people"],
+    "institutions": ["UNZA", "CBU", "ZCAS", "ICU", "Mulungushi"],
+    "minimum_grade": "Credits in English and Mathematics; Computer Studies is useful",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K4,500 – K14,000 / month",
+    "salary_note": "Helpdesk and desktop-support roles are a common first ICT job.",
+    "image_url": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "IT support and computer helpdesk"
+  },
+  {
+    "career": "Data Analyst",
+    "career_field": "Technology",
+    "description": "Turn data into reports and insights for business, government, and development programmes.",
+    "required_subjects": {
+      "English": "4",
+      "Mathematics": "3",
+      "Computer Studies": "5",
+      "Additional Mathematics": "5"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Technology", "Science", "Problem solving"],
+    "institutions": ["UNZA", "CBU", "Mulungushi", "ZCAS"],
+    "minimum_grade": "5 Credits including English and Mathematics; Additional Mathematics is an advantage",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K6,500 – K22,000 / month",
+    "salary_note": "Banks, telecoms, and research firms often pay above public statistical-office scales.",
+    "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Data analysis dashboards"
+  },
+  {
+    "career": "Graphic Designer",
+    "career_field": "Arts",
+    "description": "Create visual work for print, brands, and digital media - posters, logos, layouts, and campaign art.",
+    "required_subjects": {
+      "English": "5",
+      "Art and Design": "5"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Arts and Design", "Design", "Media & Communications"],
+    "institutions": ["Evelyn Hone College", "UNZA", "ICU"],
+    "minimum_grade": "Credit in English; Art and Design is an advantage. Confirm the current college or university advert.",
+    "scholarships": ["Government Bursary", "HELSB", "TEVET bursary"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K4,000 – K14,000 / month",
+    "salary_note": "Agency, in-house, and freelance pay vary with portfolio and clients.",
+    "image_url": "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Graphic design workspace"
+  },
+  {
+    "career": "Photographer",
+    "career_field": "Arts",
+    "description": "Take and edit photos for events, news, portraits, and commercial work.",
+    "required_subjects": {
+      "English": "5",
+      "Art and Design": "6"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Arts and Design", "Photography", "Media & Communications"],
+    "institutions": ["Evelyn Hone College"],
+    "minimum_grade": "English is useful; Art and Design helps. Many photographers also build a portfolio and short skills courses.",
+    "scholarships": ["TEVET bursary"],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K3,500 – K12,000 / month",
+    "salary_note": "Event, studio, and freelance work is often project-based rather than a fixed salary.",
+    "image_url": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Photography and camera work"
+  },
+  {
+    "career": "Communications Officer",
+    "career_field": "Media",
+    "description": "Write and share organisational messages - press notes, social media, radio spots, and community outreach.",
+    "required_subjects": {
+      "English": "3",
+      "Literature in English": "5",
+      "Civic Education": "5"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Media & Communications", "Writing"],
+    "institutions": ["UNZA", "ICU"],
+    "minimum_grade": "Strong English; Literature or Civic Education is an advantage",
+    "scholarships": ["Government Bursary", "HELSB"],
+    "helsb_eligible": true,
+    "salary_range_zmw": "K5,000 – K16,000 / month",
+    "salary_note": "NGOs, government, and private firms use different communications scales.",
+    "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Communications and media work"
+  },
+  {
+    "career": "Hotel and Tourism Officer",
+    "career_field": "Hospitality",
+    "description": "Help guests, plan tours, and keep hotel or lodge operations running - front office, reservations, and visitor services.",
+    "required_subjects": {
+      "English": "5",
+      "Geography": "6",
+      "Commerce": "6"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Hospitality", "Tourism", "Travel"],
+    "institutions": [
+      "Evelyn Hone College",
+      "Livingstone Institute of Business and Engineering Studies"
+    ],
+    "minimum_grade": "Credit in English is typical; Geography or Commerce helps. Confirm the current hospitality advert.",
+    "scholarships": ["TEVET bursary"],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K3,500 – K12,000 / month",
+    "salary_note": "Lodges, hotels, and tour operators pay differently; tips and season matter.",
+    "image_url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Hotel and tourism hospitality"
+  },
+  {
+    "career": "Chef",
+    "career_field": "Hospitality",
+    "description": "Prepare food in hotels, restaurants, lodges, and catering - from kitchen basics to menu work.",
+    "required_subjects": {
+      "English": "6",
+      "Food and Nutrition": "6"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Hospitality", "Food"],
+    "institutions": [
+      "Evelyn Hone College",
+      "Livingstone Institute of Business and Engineering Studies"
+    ],
+    "minimum_grade": "Grade 12 or equivalent is typical for a hospitality certificate; Food and Nutrition helps. Confirm the college advert.",
+    "scholarships": ["TEVET bursary"],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K3,000 – K12,000 / month",
+    "salary_note": "Kitchen grade, hotel star rating, and overtime change take-home pay.",
+    "image_url": "https://images.unsplash.com/photo-1556910103-1c0276ad348b?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Chef preparing food"
+  },
+  {
+    "career": "Cabin Crew",
+    "career_field": "Hospitality",
+    "description": "Look after airline passengers - safety briefings, cabin service, and customer care. This is hospitality work with an aviation setting.",
+    "required_subjects": {
+      "English": "5",
+      "Geography": "6"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Hospitality", "Aviation", "Travel"],
+    "institutions": ["Airline or aviation training school (confirm)"],
+    "minimum_grade": "Strong English is typical. Airlines also set their own age, medical, and training rules - PathStep does not apply those.",
+    "scholarships": [],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K5,000 – K18,000 / month",
+    "salary_note": "Pay depends on the airline, routes, and allowances. Confirm with the carrier.",
+    "image_url": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Air travel and cabin service"
+  },
+  {
+    "career": "Electrician",
+    "career_field": "Trades",
+    "description": "Install and repair electrical wiring and equipment in homes, workshops, and industry. Usually a TEVET craft or technician route, not a university degree.",
+    "required_subjects": {
+      "English": "6",
+      "Mathematics": "6",
+      "Science": "6"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Trades", "Engineering"],
+    "institutions": [
+      "Northern Technical College (NORTEC)",
+      "Lusaka Business and Technical College",
+      "Kabwe Institute of Technology"
+    ],
+    "minimum_grade": "Grade 12 or equivalent is typical for craft or technician programmes. PathStep does not use official TEVETA cut-offs - confirm the college advert.",
+    "scholarships": ["TEVET bursary"],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K3,500 – K12,000 / month",
+    "salary_note": "Self-employed and contractor rates vary with jobs and materials.",
+    "image_url": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Electrical trade work"
+  },
+  {
+    "career": "Plumber",
+    "career_field": "Trades",
+    "description": "Fit and repair water, drainage, and sanitation systems. Usually a TEVET construction or plumbing craft, not a university degree.",
+    "required_subjects": {
+      "English": "6",
+      "Mathematics": "6"
+    },
+    "subjects_required": ["English"],
+    "interests": ["Trades"],
+    "institutions": [
+      "Lusaka Business and Technical College",
+      "Kitwe Vocational Training Centre",
+      "Chipata Trades Training Institute"
+    ],
+    "minimum_grade": "Grade 12 or equivalent is typical for a craft certificate; some trade tests accept a lower school leaving level. Confirm the college advert.",
+    "scholarships": ["TEVET bursary"],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K3,000 – K10,000 / month",
+    "salary_note": "Site work and self-employment often pay per job rather than a fixed salary.",
+    "image_url": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Plumbing trade work"
+  },
+  {
+    "career": "Automotive Mechanic",
+    "career_field": "Trades",
+    "description": "Service and repair vehicles - engines, brakes, electrics. Usually a TEVET automotive craft, not a mechanical engineering degree.",
+    "required_subjects": {
+      "English": "6",
+      "Mathematics": "6",
+      "Science": "6"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Trades"],
+    "institutions": [
+      "Northern Technical College (NORTEC)",
+      "Livingstone Institute of Business and Engineering Studies",
+      "Luanshya Technical and Business College"
+    ],
+    "minimum_grade": "Grade 12 or equivalent is typical for craft or technician programmes. Confirm the college advert.",
+    "scholarships": ["TEVET bursary"],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K3,500 – K12,000 / month",
+    "salary_note": "Workshops, mines, and own-garage work differ widely.",
+    "image_url": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Automotive mechanic workshop"
+  },
+  {
+    "career": "Welder",
+    "career_field": "Trades",
+    "description": "Join metal for fabrication, construction, and plant work. Usually a TEVET fabrication or welding craft, not a university degree.",
+    "required_subjects": {
+      "English": "6",
+      "Mathematics": "6",
+      "Design and Technology": "6"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Trades"],
+    "institutions": [
+      "Northern Technical College (NORTEC)",
+      "Kitwe Vocational Training Centre",
+      "Mansa Trades Training Institute"
+    ],
+    "minimum_grade": "Grade 12 or equivalent is typical for a craft certificate. Confirm the college advert.",
+    "scholarships": ["TEVET bursary"],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K3,500 – K13,000 / month",
+    "salary_note": "Mine, construction, and workshop rates vary with coded welding tickets.",
+    "image_url": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Welding and metal fabrication"
+  },
+  {
+    "career": "Pilot",
+    "career_field": "Aviation",
+    "description": "Fly aircraft after a Civil Aviation Authority licence. In Zambia the usual first civil step is a Private Pilot Licence at ZASTI, Kenneth Kaunda International Airport (KKIA) in Lusaka, or another approved training organisation, then a Commercial Pilot Licence before paid airline or charter work.",
+    "required_subjects": {
+      "English": "6",
+      "Mathematics": "6",
+      "Science": "6",
+      "Physics": "6",
+      "Geography": "6"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Aviation", "Hospitality"],
+    "institutions": ["Zambia Air Services Training Institute (ZASTI)"],
+    "minimum_grade": "ZASTI publishes a full Grade 12 with credits including English, Mathematics, and science (Physics or Physical Science; Geography is also listed on the flying-school page), plus an aviation medical. A PPL is not a paid job. Confirm the current ZASTI advert and CAA - PathStep does not use official CAA cut-offs.",
+    "scholarships": [],
+    "helsb_eligible": false,
+    "salary_range_zmw": "Varies - often unpaid while training",
+    "salary_note": "PPL holders cannot be paid to fly. Airline and charter pay starts after a commercial licence and hours. Confirm with the operator.",
+    "image_url": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Aircraft cockpit and flight deck"
+  },
+  {
+    "career": "Aircraft Maintenance Engineer",
+    "career_field": "Aviation",
+    "description": "Inspect, repair, and certify aircraft systems - airframes and engines or avionics - usually through a TEVETA diploma at ZASTI rather than a university engineering degree.",
+    "required_subjects": {
+      "English": "6",
+      "Mathematics": "4",
+      "Science": "4",
+      "Physics": "4"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Aviation", "Engineering", "Trades"],
+    "institutions": ["Zambia Air Services Training Institute (ZASTI)"],
+    "minimum_grade": "ZASTI direct entry asks for merits in Mathematics and Science, a credit in English, two related subjects, an aptitude test, and medical fitness. About three years. Confirm the current advert.",
+    "scholarships": ["TEVET bursary"],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K4,500 – K16,000 / month",
+    "salary_note": "Airlines, maintenance organisations, and airports pay differently. A TEVETA diploma is not an automatic CAA licence.",
+    "image_url": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Aircraft maintenance engineering"
+  },
+  {
+    "career": "Air Traffic Controller",
+    "career_field": "Aviation",
+    "description": "Direct aircraft on the ground and in the air so flights stay safe and orderly. Training is typically at ZASTI, then on-the-job rating at an air traffic unit. ZACL provides air navigation services in Zambian airspace.",
+    "required_subjects": {
+      "English": "6",
+      "Mathematics": "6",
+      "Geography": "6",
+      "Science": "6",
+      "Physics": "6"
+    },
+    "subjects_required": ["English", "Mathematics"],
+    "interests": ["Aviation"],
+    "institutions": ["Zambia Air Services Training Institute (ZASTI)"],
+    "minimum_grade": "ZASTI publishes Grade 12 with five credits including English, Mathematics, Geography, and Physical Science; age 18 or older; and a Class 3 aviation medical. Confirm the current ATM or diploma advert.",
+    "scholarships": [],
+    "helsb_eligible": false,
+    "salary_range_zmw": "K6,000 – K20,000 / month",
+    "salary_note": "ZACL and other ANS employers set their own scales after unit ratings. PathStep does not hire controllers.",
+    "image_url": "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?auto=format&fit=crop&w=800&q=80",
+    "image_alt": "Air traffic and airport operations"
+  }
+]
+

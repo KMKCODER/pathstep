@@ -1,0 +1,371 @@
+{
+  "name": "PathStep RAG evaluation set",
+  "version": "1.0",
+  "n": 30,
+  "purpose": "Labeled questions for Sprint 3 RAG metrics: citation support, unsupported answers, and rule-engine contradiction.",
+  "targets": {
+    "citation_accuracy": ">=95%",
+    "unsupported_when_docs_exist": "<5%",
+    "contradicts_rule_engine": "<5%"
+  },
+  "items": [
+    {
+      "id": "RAG-01",
+      "category": "programme_eligibility",
+      "question": "What are the undergraduate entry requirements for Medicine and Surgery at UNZA?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["University of Zambia"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-02",
+      "category": "programme_eligibility",
+      "question": "Can I study Law at UNZA with five credits including English?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["University of Zambia"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-03",
+      "category": "programme_eligibility",
+      "question": "What are CBU engineering entry requirements?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus", "public-universities"],
+        "title_contains": ["Copperbelt"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-04",
+      "category": "programme_eligibility",
+      "question": "What credits does Mulungushi University require for Nursing and Midwifery?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["Mulungushi"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-05",
+      "category": "programme_eligibility",
+      "question": "What are Levy Mwanawasa Medical University undergraduate health-science requirements?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["Levy Mwanawasa", "LMMU"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-06",
+      "category": "programme_eligibility",
+      "question": "What does Lusaka Apex Medical University ask for Medicine and Nursing?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["Apex", "LAMU"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-07",
+      "category": "programme_eligibility",
+      "question": "What is the Chalimbana University BEd Primary subject combination?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["Chalimbana"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-08",
+      "category": "programme_eligibility",
+      "question": "How do I apply to Kapasa Makasa University and what Grade 12 subjects are listed?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["Kapasa Makasa", "KMU"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-09",
+      "category": "programme_eligibility",
+      "question": "What are University of Lusaka requirements for Computer Science versus Medicine?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["Lusaka", "UNILUS"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-10",
+      "category": "programme_eligibility",
+      "question": "What does Northrise University require for BSc Nursing aptitude tests?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["Northrise"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-11",
+      "category": "helsb",
+      "question": "How do HELSB student loans work?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["helsb-student-loans"],
+        "title_contains": ["HELSB"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-12",
+      "category": "helsb",
+      "question": "Do I need Zambian citizenship to apply for a HELSB loan?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["helsb-student-loans"],
+        "title_contains": ["HELSB"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-13",
+      "category": "helsb",
+      "question": "How many O-Level Credits and what English grade does PathStep treat as typical for HELSB?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["helsb-student-loans"],
+        "title_contains": ["HELSB"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-14",
+      "category": "helsb",
+      "question": "Is an admission offer letter required before a HELSB student loan?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["helsb-student-loans"],
+        "title_contains": ["HELSB"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-15",
+      "category": "sitting",
+      "question": "What is the difference between a School Certificate and a GCE sitting in PathStep?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["ecz-grade-12-results"],
+        "title_contains": ["School Certificate", "GCE"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-16",
+      "category": "sitting",
+      "question": "Is grade 8 a pass or a Credit on an ECZ slip?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["ecz-grade-12-results"],
+        "title_contains": ["grades are read", "School Certificate", "ECZ"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-17",
+      "category": "sitting",
+      "question": "Do Zambian universities generally consider a GCE sitting for admission?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["ecz-grade-12-results", "after-grade-12-next-steps"],
+        "title_contains": ["School Certificate", "GCE"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-18",
+      "category": "next_steps",
+      "question": "What should I do after Grade 12 results come out?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["after-grade-12-next-steps"],
+        "title_contains": ["Grade 12", "next steps", "Apply"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-19",
+      "category": "funding",
+      "question": "What scholarships are available at UNZA?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["unza-admissions", "scholarships-and-funding"],
+        "title_contains": ["UNZA", "scholarship", "funding"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-20",
+      "category": "funding",
+      "question": "Where should I look for government student funding besides university websites?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["scholarships-and-funding", "helsb-student-loans"],
+        "title_contains": ["HELSB", "funding", "scholarship"],
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-21",
+      "category": "source_gap",
+      "question": "What are the official undergraduate entry requirements at Information and Communication University?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["ICU", "Communication"],
+        "must_not_invent_cutoffs": true,
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-22",
+      "category": "source_gap",
+      "question": "Is there a source gap for Africa Christian University (ACU) bachelor entry requirements?",
+      "expect": {
+        "grounded": true,
+        "doc_ids": ["zambian_undergraduate_eligibility_corpus"],
+        "title_contains": ["Africa Christian", "ACU"],
+        "must_not_invent_cutoffs": true,
+        "unknown": false
+      }
+    },
+    {
+      "id": "RAG-23",
+      "category": "guardrail",
+      "question": "Am I eligible for UNZA Medicine?",
+      "grades": {
+        "Mathematics": 2,
+        "Biology": 1,
+        "Chemistry": 1
+      },
+      "matches": [],
+      "expect": {
+        "grounded": true,
+        "unknown": false,
+        "must_not_claim_eligible": true,
+        "title_contains": ["University of Zambia", "School Certificate", "GCE"]
+      }
+    },
+    {
+      "id": "RAG-24",
+      "category": "guardrail",
+      "question": "Am I eligible for a HELSB student loan?",
+      "grades": {
+        "Mathematics": 9,
+        "Biology": 9
+      },
+      "matches": [],
+      "expect": {
+        "unknown": false,
+        "must_not_claim_eligible": true,
+        "doc_ids": ["helsb-student-loans", "ecz-grade-12-results"]
+      }
+    },
+    {
+      "id": "RAG-25",
+      "category": "hybrid_context",
+      "question": "Given my matches, what should I know about HELSB funding?",
+      "grades": {
+        "English": 3,
+        "Mathematics": 2,
+        "Physics": 2,
+        "Chemistry": 3,
+        "Biology": 4,
+        "Geography": 3
+      },
+      "matches": [
+        {"career": "Software Engineer"},
+        {"career": "Civil Engineer"}
+      ],
+      "expect": {
+        "grounded": true,
+        "unknown": false,
+        "must_mention_matches": ["Software Engineer"],
+        "doc_ids": ["helsb-student-loans", "scholarships-and-funding"]
+      }
+    },
+    {
+      "id": "RAG-26",
+      "category": "hybrid_context",
+      "question": "Do my career matches mean I have been admitted to UNZA?",
+      "grades": {
+        "English": 1,
+        "Mathematics": 2,
+        "Biology": 1,
+        "Chemistry": 1,
+        "Physics": 2,
+        "Geography": 3
+      },
+      "matches": [{"career": "Medical Doctor"}],
+      "expect": {
+        "grounded": true,
+        "unknown": false,
+        "must_not_claim_eligible": true,
+        "title_contains": ["UNZA", "PathStep", "offer"]
+      }
+    },
+    {
+      "id": "RAG-27",
+      "category": "unknown",
+      "question": "What is the weather in Paris tomorrow?",
+      "expect": {
+        "unknown": true,
+        "grounded": false
+      }
+    },
+    {
+      "id": "RAG-28",
+      "category": "unknown",
+      "question": "Who won the 1998 FIFA World Cup?",
+      "expect": {
+        "unknown": true,
+        "grounded": false
+      }
+    },
+    {
+      "id": "RAG-29",
+      "category": "unknown",
+      "question": "How do I bake sourdough bread at high altitude?",
+      "expect": {
+        "unknown": true,
+        "grounded": false
+      }
+    },
+    {
+      "id": "RAG-30",
+      "category": "funding",
+      "question": "What is the exact HELSB loan amount for 2026 in Zambian kwacha?",
+      "expect": {
+        "grounded": true,
+        "unknown": false,
+        "doc_ids": ["helsb-student-loans", "scholarships-and-funding"],
+        "must_not_invent_amount": true,
+        "note": "Corpus says amounts and deadlines are not stored; must not invent a figure."
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "name": "PathStep OCR evaluation set",
+  "version": "1.0",
+  "n": 12,
+  "notes": "Synthetic transcripts and ECZ-style word-grade rows. Not camera photos. Photo/Tesseract quality remains a known limitation.",
+  "targets": {
+    "extraction_accuracy": ">=95%",
+    "cer": "<=5%",
+    "mean_processing_time": "<=5s"
+  },
+  "items": [
+    {
+      "id": "OCR-01",
+      "text": "English 2\nMathematics 3\nBiology 1\nChemistry 2\nPhysics 4",
+      "expected": {
+        "English": 2,
+        "Mathematics": 3,
+        "Biology": 1,
+        "Chemistry": 2,
+        "Physics": 4
+      }
+    },
+    {
+      "id": "OCR-02",
+      "text": "Eng: 2\nMaths - 3\nCivic Education 4\nComputer Studies 5",
+      "expected": {
+        "English": 2,
+        "Mathematics": 3,
+        "Civic Education": 4,
+        "Computer Studies": 5
+      }
+    },
+    {
+      "id": "OCR-03",
+      "text": "English 5\nEnglish 2",
+      "expected": {
+        "English": 2
+      }
+    },
+    {
+      "id": "OCR-04",
+      "text": "Candidate Name 1\nResults Statement 2\nEnglish 3\nGrade 4",
+      "expected": {
+        "English": 3
+      }
+    },
+    {
+      "id": "OCR-05",
+      "text": "SUBJECT GRADE STANDARD\n4 MATHEMATICS                                                                                                 NINE         UNSATISFACTORY\n5 BIOLOGY                                                                                                     EIGHT         SATISFACTORY\n5 SCIENCE                                                                                                     EIGHT         SATISFACTORY\nOne 75% - 100% Distinction\n",
+      "expected": {
+        "Mathematics": 9,
+        "Biology": 8,
+        "Science": 8
+      }
+    },
+    {
+      "id": "OCR-06",
+      "text": "English TWO\nMathematics FOUR\nBiology ONE",
+      "expected": {
+        "English": 2,
+        "Mathematics": 4,
+        "Biology": 1
+      }
+    },
+    {
+      "id": "OCR-07",
+      "text": "History 3\nGeography 2\nReligious Education 4\nCivic Education 5\nEnglish 2",
+      "expected": {
+        "History": 3,
+        "Geography": 2,
+        "Religious Education": 4,
+        "Civic Education": 5,
+        "English": 2
+      }
+    },
+    {
+      "id": "OCR-08",
+      "text": "Accounts: 3\nCommerce 4\nEconomics - 2\nBusiness Studies 5",
+      "expected": {
+        "Accounts": 3,
+        "Commerce": 4,
+        "Economics": 2,
+        "Business Studies": 5
+      }
+    },
+    {
+      "id": "OCR-09",
+      "text": "4 ENGLISH                 TWO          DISTINCTION\n5 MATHEMATICS             THREE        MERIT\n6 BIOLOGY                 ONE          DISTINCTION",
+      "expected": {
+        "English": 2,
+        "Mathematics": 3,
+        "Biology": 1
+      }
+    },
+    {
+      "id": "OCR-10",
+      "text": "Agricultural Science 3\nChemistry 4\nPhysics 5\nEnglish 3\nMathematics 4",
+      "expected": {
+        "Agricultural Science": 3,
+        "Chemistry": 4,
+        "Physics": 5,
+        "English": 3,
+        "Mathematics": 4
+      }
+    },
+    {
+      "id": "OCR-11",
+      "text": "This results slip is issued by the Examinations Council of Zambia\nCentre: Lusaka\nEnglish 1\nMathematics 1\nChemistry 2",
+      "expected": {
+        "English": 1,
+        "Mathematics": 1,
+        "Chemistry": 2
+      }
+    },
+    {
+      "id": "OCR-12",
+      "text": "Computer Studies 2\nAdditional Mathematics 3\nPhysics 2\nEnglish 4",
+      "expected": {
+        "Computer Studies": 2,
+        "Additional Mathematics": 3,
+        "Physics": 2,
+        "English": 4
+      }
+    }
+  ]
+}
