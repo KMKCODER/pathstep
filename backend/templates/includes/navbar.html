@@ -1,0 +1,54 @@
+{# Primary PathStep menu. Hash links stay on home; other pages jump back to /#section. #}
+<nav class="navbar navbar-expand-lg navbar-dark navbar-pathstep sticky-top" aria-label="Primary">
+    <div class="container navbar-inner">
+        <a class="navbar-brand" href="/" aria-label="PathStep home">
+            <span class="navbar-logo wordmark">Path<span class="wordmark-accent">Step</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#pp-navbar" aria-controls="pp-navbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="pp-navbar">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="{% if request.resolver_match.url_name == 'index' %}#get-started{% else %}/#get-started{% endif %}">Get started</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% if request.resolver_match.url_name == 'index' %}#results-section{% else %}/#results-section{% endif %}">Matches</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% if request.resolver_match.url_name == 'index' %}#rankings{% else %}/#rankings{% endif %}">Rankings</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link{% if request.resolver_match.url_name == 'helsb' %} is-active{% endif %}"
+                       href="/helsb"{% if request.resolver_match.url_name == 'helsb' %} aria-current="page"{% endif %}>HELSB</a>
+                </li>
+                <li class="nav-item theme-toggle-item">
+                    <button type="button" class="theme-toggle" id="theme-toggle"
+                            aria-label="Switch to dark mode" aria-pressed="false"
+                            title="Switch to dark mode">
+                        <span class="theme-toggle-track" aria-hidden="true">
+                            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" focusable="false">
+                                <circle cx="12" cy="12" r="4"></circle>
+                                <path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"></path>
+                            </svg>
+                            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" focusable="false">
+                                <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path>
+                            </svg>
+                            <span class="theme-toggle-thumb"></span>
+                        </span>
+                        <span class="visually-hidden theme-toggle-label">Dark mode</span>
+                    </button>
+                </li>
+                <li class="nav-item nav-cta-item">
+                    {% if request.resolver_match.url_name == 'index' %}
+                    <button type="button" class="nav-cta" id="open-chat-nav">Ask PathStep</button>
+                    {% else %}
+                    <a class="nav-cta" href="/#chat-section">Ask PathStep</a>
+                    {% endif %}
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

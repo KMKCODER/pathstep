@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#167d8d" id="theme-color-meta">
+    <title>PathStep - Zambian Secondary School Career Guidance</title>
+    <!-- Apply saved/system theme before paint to avoid a light→dark flash -->
+    <script>
+        (() => {
+            const saved = localStorage.getItem("pathstep-theme");
+            const theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.dataset.theme = theme;
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css?v=teal2">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f1c2e%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial,sans-serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%235fb3c0%27%3EPS%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <!-- Primary navigation -->
+    {% include "includes/navbar.html" %}
+
+    <!-- Full-bleed hero: photo + navy scrim for readable copy -->
+    <section class="hero-plane" aria-label="PathStep introduction">
+        <img class="hero-photo"
+             src="/static/images/hero/hero.png"
+             alt="Zambian graduates and professionals ready for career pathways"
+             width="1920"
+             height="1080"
+             fetchpriority="high">
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-plane-inner container">
+            <div class="hero-copy">
+                <p class="hero-eyebrow">Advisory guidance for Zambian Secondary School learners</p>
+                <p class="brand-lockup">
+                    <span class="hero-logo wordmark">Path<span class="wordmark-accent">Step</span></span>
+                </p>
+                <h1>Find your <span class="hero-accent">career path</span></h1>
+                <p class="hero-support">
+                    Match ECZ Grade 12 results to Zambian careers, compare universities,
+                    check HELSB readiness, and ask follow-up questions.
+                </p>
+                <div class="hero-actions">
+                    <a href="#get-started" class="btn btn-pp btn-lg">Start with your grades</a>
+                    <a href="#rankings" class="btn btn-outline-pp btn-lg">View rankings</a>
+                </div>
+            </div>
+        </div>
+        <a class="hero-scroll" href="#how-it-works">
+            <span class="visually-hidden">See how PathStep works</span>
+            <span class="hero-scroll-mark" aria-hidden="true"></span>
+        </a>
+    </section>
+
+    <main>
+        <!-- Product overview -->
+        <section id="how-it-works" class="section how-section">
+            <div class="container">
+                <header class="how-header">
+                    <h2>How it works</h2>
+                    <p class="section-lead">
+                        Three steps from your Grade 12 results to careers, universities, funding checks, and chat.
+                    </p>
+                </header>
+                <ol class="steps">
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">01</span>
+                        <div class="step-body">
+                            <h3>Share your grades</h3>
+                            <p>Upload a clear ECZ results slip or enter your subjects and grades manually.</p>
+                            <p class="step-note">Photo of your slip, or type subjects one by one.</p>
+                        </div>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">02</span>
+                        <div class="step-body">
+                            <h3>Match &amp; compare</h3>
+                            <p>Review ranked careers, university ranks, and advisory salaries. Open the HELSB checker when you are ready to look at loans.</p>
+                            <p class="step-note">See what fits your credits before you apply.</p>
+                        </div>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">03</span>
+                        <div class="step-body">
+                            <h3>Ask PathStep</h3>
+                            <p>Use the chat after your matches for follow-up questions about programmes, admissions, and next steps.</p>
+                            <p class="step-note">Answers use official notes where we have them.</p>
+                        </div>
+                    </li>
+                </ol>
+                <p class="how-cta">
+                    <a href="#get-started" class="how-cta-link">Get started with your grades</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Grade entry: manual subjects or OCR upload (same match API) -->
+        <section id="get-started" class="section tools-section">
+            <div class="container">
+                <header class="tools-header">
+                    <div class="tools-header-copy">
+                        <p class="results-kicker">Your grades</p>
+                        <h2>Get started</h2>
+                        <p class="section-lead">
+                            Enter grades manually or upload a results slip both produce the same career matches.
+                        </p>
+                    </div>
+                </header>
+
+                <div class="tools-card">
+                    <div class="tools-tabs-header">
+                        <ul class="nav nav-tabs tools-tabs" id="entry-tabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="manual-tab" data-bs-toggle="tab"
+                                        data-bs-target="#manual-pane" type="button" role="tab"
+                                        aria-controls="manual-pane" aria-selected="true">
+                                    <span class="tools-tab-num" aria-hidden="true">01</span>
+                                    Manual Grade Entry
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="upload-tab" data-bs-toggle="tab"
+                                        data-bs-target="#upload-pane" type="button" role="tab"
+                                        aria-controls="upload-pane" aria-selected="false">
+                                    <span class="tools-tab-num" aria-hidden="true">02</span>
+                                    Upload Results Slip
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tools-body">
+                        <div class="tab-content" id="entry-tab-content">
+                            <div class="tab-pane fade show active" id="manual-pane" role="tabpanel"
+                                 aria-labelledby="manual-tab" tabindex="0">
+                                <div class="manual-stack">
+                                <div class="manual-entry-intro">
+                                    <div>
+                                        <h3>Select your ECZ subjects</h3>
+                                        <p class="tool-hint mb-0">
+                                            Add the subjects and grades from your ECZ results slip.
+                                            Select a common subject, then select its grade - or use More subjects for the rest.
+                                        </p>
+                                        <p class="manual-rule-note">
+                                            Universities consider a School Certificate sitting (5 passes including English with 2 credits, or 6 passes including English with 1 credit).
+                                        </p>
+                                    </div>
+                                    <button type="button" class="btn btn-sm btn-outline-pp" id="clear-grades">
+                                        Clear all
+                                    </button>
+                                </div>
+                                <form id="manual-form">
+                                    {{ manual_subjects|json_script:"manual-subjects-data" }}
+                                    {{ manual_subject_groups|json_script:"manual-subject-groups-data" }}
+                                    <div class="grade-entry-builder">
+                                        <div class="grade-entry-controls">
+                                            <div class="manual-panel grade-entry-field">
+                                                <p class="manual-panel-kicker">Subject</p>
+                                                <p class="form-label" id="entry-subject-label">Common subjects</p>
+                                                <div class="subject-quick" id="subject-quick" role="group" aria-labelledby="entry-subject-label"></div>
+                                                <label class="form-label subject-more-label" for="entry-subject">More subjects</label>
+                                                <select class="form-select" id="entry-subject">
+                                                    <option value="">Select a subject…</option>
+                                                </select>
+                                            </div>
+                                            <div class="manual-panel grade-entry-field grade-entry-field-grade">
+                                                <p class="manual-panel-kicker">Grade</p>
+                                                <label class="form-label" for="entry-grade">ECZ grade</label>
+                                                <select class="visually-hidden" id="entry-grade">
+                                                    <option value="">Select grade…</option>
+                                                    <option value="1">1 - Distinction</option>
+                                                    <option value="2">2 - Distinction</option>
+                                                    <option value="3">3 - Merit</option>
+                                                    <option value="4">4 - Merit</option>
+                                                    <option value="5">5 - Credit</option>
+                                                    <option value="6">6 - Credit</option>
+                                                    <option value="7">7 - Satisfactory</option>
+                                                    <option value="8">8 - Unsatisfactory (pass)</option>
+                                                    <option value="9">9 - Fail</option>
+                                                    <option value="0">ABS - Absent</option>
+                                                </select>
+                                                <div class="grade-picks" id="grade-picks" role="group" aria-label="ECZ grade">
+                                                    <button type="button" class="grade-pick" data-grade="1" title="1 - Distinction">1</button>
+                                                    <button type="button" class="grade-pick" data-grade="2" title="2 - Distinction">2</button>
+                                                    <button type="button" class="grade-pick" data-grade="3" title="3 - Merit">3</button>
+                                                    <button type="button" class="grade-pick" data-grade="4" title="4 - Merit">4</button>
+                                                    <button type="button" class="grade-pick" data-grade="5" title="5 - Credit">5</button>
+                                                    <button type="button" class="grade-pick" data-grade="6" title="6 - Credit">6</button>
+                                                    <button type="button" class="grade-pick" data-grade="7" title="7 - Satisfactory">7</button>
+                                                    <button type="button" class="grade-pick" data-grade="8" title="8 - Unsatisfactory (pass)">8</button>
+                                                    <button type="button" class="grade-pick" data-grade="9" title="9 - Fail">9</button>
+                                                    <button type="button" class="grade-pick grade-pick-abs" data-grade="0" title="ABS - Absent">ABS</button>
+                                                </div>
+                                                <p class="grade-pick-caption">1–2 Distinction · 3–4 Merit · 5–6 Credit · 7 Satisfactory · 8 Pass · 9 Fail</p>
+                                            </div>
+                                        </div>
+                                        <p class="grade-entry-hint tool-hint mb-0" id="grade-entry-hint" aria-live="polite">Choose a subject, then select its grade.</p>
+                                    </div>
+
+                                    <section class="manual-panel entered-grades-block" aria-labelledby="entered-grades-heading">
+                                        <p class="manual-panel-kicker">Your list</p>
+                                        <div class="entered-grades-header">
+                                            <h3 class="entered-grades-title" id="entered-grades-heading">Your entered subjects</h3>
+                                            <span id="selected-subject-count">0 of 6 subjects</span>
+                                        </div>
+                                        <ul id="entered-grades-list" class="entered-grades-list" aria-live="polite">
+                                            <li class="entered-grades-empty" id="entered-grades-empty">
+                                                No subjects added yet. Choose a subject, then select a grade.
+                                            </li>
+                                        </ul>
+                                    </section>
+
+                                    <section class="manual-panel interests-block" aria-labelledby="interests-heading">
+                                        <p class="manual-panel-kicker">Optional</p>
+                                        <h3 class="interests-title" id="interests-heading">What interests you?</h3>
+                                        <p class="tool-hint">Each chip is one career type only - Engineering shows engineering careers, Health shows health careers. Select more than one to include each type.</p>
+                                        <div class="interest-chips" id="interest-chips" role="group" aria-label="Interests">
+                                            {% for interest in interest_options %}
+                                            <button type="button" class="interest-chip" data-interest="{{ interest }}"
+                                                    aria-pressed="false">{{ interest }}</button>
+                                            {% endfor %}
+                                            <button type="button" class="interest-chip interest-chip-other"
+                                                    id="interest-other-btn" aria-pressed="false"
+                                                    aria-expanded="false" aria-controls="interest-other-form">
+                                                Other
+                                            </button>
+                                        </div>
+                                        <div class="interest-other-form d-none" id="interest-other-form">
+                                            <label class="visually-hidden" for="interest-other-input">Type a specific interest</label>
+                                            <input type="text" class="form-control" id="interest-other-input"
+                                                   maxlength="40" autocomplete="off"
+                                                   placeholder="Type a specific interest, e.g. mining">
+                                            <button type="button" class="btn btn-pp" id="interest-other-add">Add</button>
+                                        </div>
+                                        <p class="grade-entry-hint mb-0" id="interest-other-hint" aria-live="polite"></p>
+                                    </section>
+                                    <div id="grade-feedback" class="grade-feedback d-none" role="alert" aria-live="polite"></div>
+                                    <div class="manual-submit-bar">
+                                        <p class="mb-0 small text-muted">
+                                            Your selected grades are used only to generate career matches.
+                                        </p>
+                                        <button type="submit" class="btn btn-cta">Get Career Matches</button>
+                                    </div>
+                                </form>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="upload-pane" role="tabpanel"
+                                 aria-labelledby="upload-tab" tabindex="0">
+                                <form id="upload-form" class="upload-modern"
+                                      data-max-upload-mb="{{ max_upload_size_mb }}">
+                                    <section class="manual-panel upload-panel">
+                                        <p class="manual-panel-kicker">Slip</p>
+                                        <h3 class="upload-panel-title">Upload your results slip</h3>
+                                        <p class="tool-hint mb-0">
+                                            Drop a clear photo or a text-based ECZ PDF. You will review extracted subject grades before matching.
+                                        </p>
+                                    <div class="upload-dropzone" id="upload-dropzone" tabindex="0"
+                                         role="button" aria-controls="slip-file"
+                                         aria-label="Upload results slip by dropping a file or browsing">
+                                        <input type="file" class="upload-input" id="slip-file"
+                                               accept=".jpg,.jpeg,.png,.pdf,.tiff,.bmp,image/*,application/pdf">
+                                        <div class="upload-dropzone-inner" id="upload-idle">
+                                            <div class="upload-icon-well" aria-hidden="true">
+                                                <svg class="upload-icon" viewBox="0 0 64 64" width="28" height="28">
+                                                    <rect x="12" y="16" width="40" height="32" rx="6" fill="none" stroke="currentColor" stroke-width="3"/>
+                                                    <path d="M32 40V24M32 24l-7 8M32 24l7 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                            </div>
+                                            <p class="upload-title">Drop your ECZ results slip here</p>
+                                            <p class="upload-subtitle">or <span class="upload-browse">browse files</span> from your device</p>
+                                            <ul class="upload-formats">
+                                                <li>JPG</li>
+                                                <li>PNG</li>
+                                                <li>PDF</li>
+                                                <li>TIFF</li>
+                                                <li>BMP</li>
+                                                <li>Max {{ max_upload_size_mb }} MB</li>
+                                            </ul>
+                                        </div>
+                                        <div class="upload-file-preview d-none" id="upload-preview">
+                                            <div class="upload-file-thumb" id="upload-thumb" aria-hidden="true"></div>
+                                            <div class="upload-file-meta">
+                                                <p class="upload-file-name" id="upload-file-name"></p>
+                                                <p class="upload-file-size" id="upload-file-size"></p>
+                                            </div>
+                                            <button type="button" class="upload-clear" id="upload-clear" aria-label="Remove selected file">Remove</button>
+                                        </div>
+                                    </div>
+                                    </section>
+                                    <div class="manual-submit-bar">
+                                        <p class="mb-0 small text-muted">
+                                            Use a clear JPG/PNG photo, or a text-based ECZ PDF results slip
+                                            (max {{ max_upload_size_mb }} MB).
+                                        </p>
+                                        <button type="submit" class="btn btn-cta upload-scan-btn" id="upload-scan-btn" disabled>
+                                            Scan &amp; review grades
+                                        </button>
+                                    </div>
+                                    <div id="upload-grade-feedback" class="grade-feedback d-none" role="alert" aria-live="polite"></div>
+                                    <div id="upload-status" class="upload-status" role="status" aria-live="polite"></div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="results-section" class="section results-section">
+            <div class="container">
+                <header class="results-intro">
+                    <div class="results-intro-copy">
+                        <p class="results-kicker">Your pathway</p>
+                        <h2>Career matches</h2>
+                        <p class="section-lead">
+                            Ranked by how well your grades align with each career’s subject requirements.
+                        </p>
+                    </div>
+                </header>
+
+                <div class="matches-stack">
+                    <div class="matches-toolbar">
+                        <p class="tool-hint mb-0">
+                            Advisory matches based on the grades you entered.
+                        </p>
+                        <div class="results-intro-actions">
+                            <button type="button" class="btn btn-sm btn-outline-pp" id="clear-matches">
+                                Clear matches
+                            </button>
+                            <button type="button" class="btn btn-sm btn-outline-pp" id="download-report-btn" hidden>
+                                Download PDF report
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="matches-top-grid">
+                        <section class="manual-panel matches-snapshot-panel" aria-labelledby="ecz-heading">
+                            <p class="manual-panel-kicker">Snapshot</p>
+                            <h3 class="matches-panel-title" id="ecz-heading">Your ECZ sitting</h3>
+                            <div id="ecz-summary-card" class="ecz-summary-card ecz-summary-idle" aria-live="polite">
+                                <p class="matches-empty-hint mb-0">Your points, award, and counted subjects appear here after you get matches.</p>
+                            </div>
+                        </section>
+
+                        <section class="manual-panel matches-overview-panel" aria-labelledby="overview-heading">
+                            <p class="manual-panel-kicker">Overview</p>
+                            <h3 class="matches-panel-title" id="overview-heading">How they ranked</h3>
+                            <div id="match-summary" class="match-summary match-summary-idle" aria-live="polite">
+                                <p class="matches-empty-hint mb-0">Fit counts by strength show up after matching.</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <section class="manual-panel matches-ranked-panel" aria-labelledby="matches-heading">
+                        <p class="manual-panel-kicker">Ranked</p>
+                        <h3 class="matches-panel-title" id="matches-heading">Career pathways</h3>
+                        <div id="matches-list" class="matches-list">
+                            <div class="matches-empty">
+                                <p class="matches-empty-title">No career matches yet.</p>
+                                <p class="matches-empty-hint">Enter your grades above, then click Get Career Matches.</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <section id="chat-section" class="section chat-section">
+            <div class="container">
+                <header class="chat-intro">
+                    <div class="chat-intro-copy">
+                        <p class="results-kicker">Ask PathStep</p>
+                        <h2>Chat</h2>
+                        <p class="section-lead">
+                            Ask follow-up questions about careers, universities, and HELSB.
+                            If you already entered grades, PathStep can refer to them.
+                        </p>
+                    </div>
+                </header>
+                <div id="chat-samples" class="chat-samples" aria-label="Frequently asked questions">
+                    <header class="chat-samples-head">
+                        <div>
+                            <h3 class="chat-samples-label">FAQs</h3>
+                            <p class="chat-samples-lead">Select a card to send the question to PathStep.</p>
+                        </div>
+                    </header>
+
+                    <section class="chat-sample-group" aria-labelledby="faq-about">
+                        <h4 class="chat-sample-group-title" id="faq-about">About PathStep</h4>
+                        <div class="chat-sample-list">
+                            <button type="button" class="chat-sample chat-sample-featured" data-chat-topic="about" data-chat-sample="What is PathStep?">
+                                <span class="chat-sample-section">PathStep</span>
+                                <span class="chat-sample-q">What is PathStep?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="about" data-chat-sample="Do my career matches mean I have been admitted to UNZA?">
+                                <span class="chat-sample-section">Career matches</span>
+                                <span class="chat-sample-q">Do my career matches mean I have been admitted to UNZA?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="about" data-chat-sample="What does PathStep do?">
+                                <span class="chat-sample-section">About PathStep</span>
+                                <span class="chat-sample-q">What does PathStep do?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <section class="chat-sample-group" aria-labelledby="faq-unis">
+                        <h4 class="chat-sample-group-title" id="faq-unis">Universities</h4>
+                        <div class="chat-sample-list">
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="Tell me about UNZA">
+                                <span class="chat-sample-section">University of Zambia (UNZA)</span>
+                                <span class="chat-sample-q">Tell me about UNZA</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="Tell me about Eden University">
+                                <span class="chat-sample-section">Eden University</span>
+                                <span class="chat-sample-q">Tell me about Eden University</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What campuses does UNZA have?">
+                                <span class="chat-sample-section">Campuses, fees, and intakes</span>
+                                <span class="chat-sample-q">What campuses does UNZA have?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What does it take to study at UNZA?">
+                                <span class="chat-sample-section">University of Zambia (UNZA)</span>
+                                <span class="chat-sample-q">What does it take to study at UNZA?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What does it take to study engineering at CBU?">
+                                <span class="chat-sample-section">Copperbelt University (CBU)</span>
+                                <span class="chat-sample-q">What does it take to study engineering at CBU?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What does it take to study at Levy Mwanawasa Medical University?">
+                                <span class="chat-sample-section">Levy Mwanawasa Medical University (LMMU)</span>
+                                <span class="chat-sample-q">What does it take to study at Levy Mwanawasa Medical University?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What are the undergraduate entry requirements for Medicine and Surgery at UNZA?">
+                                <span class="chat-sample-section">University of Zambia (UNZA)</span>
+                                <span class="chat-sample-q">What are the undergraduate entry requirements for Medicine and Surgery at UNZA?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="Can I study Law at UNZA with five credits including English?">
+                                <span class="chat-sample-section">University of Zambia (UNZA)</span>
+                                <span class="chat-sample-q">Can I study Law at UNZA with five credits including English?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What are CBU engineering entry requirements?">
+                                <span class="chat-sample-section">Copperbelt University (CBU)</span>
+                                <span class="chat-sample-q">What are CBU engineering entry requirements?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What scholarships are available at UNZA?">
+                                <span class="chat-sample-section">Scholarships at UNZA</span>
+                                <span class="chat-sample-q">What scholarships are available at UNZA?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What credits does Mulungushi University require for Nursing and Midwifery?">
+                                <span class="chat-sample-section">Mulungushi University</span>
+                                <span class="chat-sample-q">What credits does Mulungushi University require for Nursing and Midwifery?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="university" data-chat-sample="What are Levy Mwanawasa Medical University undergraduate health-science requirements?">
+                                <span class="chat-sample-section">Levy Mwanawasa Medical University (LMMU)</span>
+                                <span class="chat-sample-q">What are Levy Mwanawasa Medical University undergraduate health-science requirements?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <section class="chat-sample-group" aria-labelledby="faq-careers">
+                        <h4 class="chat-sample-group-title" id="faq-careers">Careers</h4>
+                        <div class="chat-sample-list">
+                            <button type="button" class="chat-sample" data-chat-topic="career" data-chat-sample="What does a Medical Doctor do?">
+                                <span class="chat-sample-section">Medical Doctor</span>
+                                <span class="chat-sample-q">What does a Medical Doctor do?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="career" data-chat-sample="What does a Software Engineer do?">
+                                <span class="chat-sample-section">Software Engineer</span>
+                                <span class="chat-sample-q">What does a Software Engineer do?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="career" data-chat-sample="Where can I study aviation or become a pilot in Zambia?">
+                                <span class="chat-sample-section">Aviation training in Zambia</span>
+                                <span class="chat-sample-q">Where can I study aviation or become a pilot in Zambia?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="career" data-chat-sample="Where can I study journalism in Zambia?">
+                                <span class="chat-sample-section">Journalism training in Zambia</span>
+                                <span class="chat-sample-q">Where can I study journalism in Zambia?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="career" data-chat-sample="Where can I study architecture or become an architect in Zambia?">
+                                <span class="chat-sample-section">Architecture training in Zambia</span>
+                                <span class="chat-sample-q">Where can I study architecture or become an architect in Zambia?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <section class="chat-sample-group" aria-labelledby="faq-grades">
+                        <h4 class="chat-sample-group-title" id="faq-grades">Grades and next steps</h4>
+                        <div class="chat-sample-list">
+                            <button type="button" class="chat-sample" data-chat-topic="grades" data-chat-sample="What is TEVET?">
+                                <span class="chat-sample-section">What TEVET is</span>
+                                <span class="chat-sample-q">What is TEVET?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="grades" data-chat-sample="What is TEVETA and can I go to college with GCE?">
+                                <span class="chat-sample-section">TEVETA, colleges, and skills</span>
+                                <span class="chat-sample-q">What is TEVETA and can I go to college with GCE?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="grades" data-chat-sample="How many colleges are in Zambia?">
+                                <span class="chat-sample-section">Colleges in Zambia</span>
+                                <span class="chat-sample-q">How many colleges are in Zambia?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="grades" data-chat-sample="What is the difference between a School Certificate and a GCE sitting in PathStep?">
+                                <span class="chat-sample-section">School Certificate versus GCE</span>
+                                <span class="chat-sample-q">What is the difference between a School Certificate and a GCE sitting in PathStep?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="grades" data-chat-sample="Is grade 8 a pass or a Credit on an ECZ slip?">
+                                <span class="chat-sample-section">How grades are read</span>
+                                <span class="chat-sample-q">Is grade 8 a pass or a Credit on an ECZ slip?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="grades" data-chat-sample="What should I do after Grade 12 results come out?">
+                                <span class="chat-sample-section">After Grade 12: practical next steps</span>
+                                <span class="chat-sample-q">What should I do after Grade 12 results come out?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <section class="chat-sample-group" aria-labelledby="faq-helsb">
+                        <h4 class="chat-sample-group-title" id="faq-helsb">HELSB and funding</h4>
+                        <div class="chat-sample-list">
+                            <button type="button" class="chat-sample" data-chat-topic="helsb" data-chat-sample="What HELSB scholarships are there besides student loans?">
+                                <span class="chat-sample-section">HELSB scholarships versus loans</span>
+                                <span class="chat-sample-q">What HELSB scholarships are there besides student loans?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="helsb" data-chat-sample="How do HELSB student loans work?">
+                                <span class="chat-sample-section">HELSB student loans</span>
+                                <span class="chat-sample-q">How do HELSB student loans work?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="helsb" data-chat-sample="Do I need Zambian citizenship to apply for a HELSB loan?">
+                                <span class="chat-sample-section">Typical loan requirements</span>
+                                <span class="chat-sample-q">Do I need Zambian citizenship to apply for a HELSB loan?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                            <button type="button" class="chat-sample" data-chat-topic="helsb" data-chat-sample="What is the exact HELSB loan amount for 2026 in Zambian kwacha?">
+                                <span class="chat-sample-section">HELSB loan amount</span>
+                                <span class="chat-sample-q">What is the exact HELSB loan amount for 2026 in Zambian kwacha?</span>
+                                <span class="chat-sample-ask">Ask PathStep</span>
+                            </button>
+                        </div>
+                    </section>
+                </div>
+                <div id="chat-panel" class="chat-panel" aria-label="PathStep chat panel">
+                    <div class="chat-panel-header">
+                        <div class="chat-panel-heading">
+                            <span class="chat-panel-avatar" aria-hidden="true">
+                                PS
+                            </span>
+                            <div class="chat-panel-title">
+                                <strong>PathStep Chat</strong>
+                                <p class="chat-panel-sub">
+                                    <span class="chat-panel-live" aria-hidden="true"></span>
+                                    Careers, universities, and HELSB
+                                </p>
+                                <p class="chat-panel-context" id="chat-context">Add grades to personalize answers</p>
+                            </div>
+                        </div>
+                        <div class="chat-panel-actions">
+                            <button type="button" class="btn btn-sm btn-outline-pp chat-clear" id="print-chat">
+                                Print chat
+                            </button>
+                            <button type="button" class="btn btn-sm btn-outline-pp chat-clear" id="clear-chat">
+                                Clear chat
+                            </button>
+                        </div>
+                    </div>
+                    <div class="chat-print-banner" aria-hidden="true">
+                        PathStep chat - advisory guidance for Zambian Grade 12 careers, universities, and HELSB
+                    </div>
+                    <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+                    <form id="chat-form" class="chat-panel-form">
+                        <div class="chat-composer-dock">
+                            <div class="chat-composer">
+                                <label class="visually-hidden" for="chat-input">Ask a question</label>
+                                <input type="text" class="form-control" id="chat-input"
+                                       placeholder="Ask about careers, universities, or HELSB…" autocomplete="off">
+                            </div>
+                            <button type="submit" class="btn btn-pp chat-send">Ask</button>
+                        </div>
+                        <p class="chat-composer-hint" id="chat-composer-hint">Enter to send · confirm details on official sites</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Server-rendered from data/zambian_universities.json (optional logo_url per uni) -->
+        <section id="rankings" class="section rankings-section">
+            <div class="container">
+                <header class="rankings-header">
+                    <p class="results-kicker">University ranks</p>
+                    <h2>Zambian university rankings</h2>
+                    <p class="section-lead">
+                        Side-by-side 2026 ranks from
+                        <a href="https://www.unirank.org/zm/ranking/" target="_blank" rel="noopener noreferrer">uniRank</a>
+                        and
+                        <a href="https://edurank.org/geo/zm/" target="_blank" rel="noopener noreferrer">EduRank</a>.
+                    </p>
+                    <p class="rankings-disclaimer" id="rankings-disclaimer">{{ rankings_disclaimer }}</p>
+                </header>
+
+                <section class="manual-panel rankings-panel" aria-labelledby="rankings-table-title">
+                    <p class="manual-panel-kicker">Comparison</p>
+                    <h3 class="matches-panel-title" id="rankings-table-title">uniRank and EduRank, 2026</h3>
+                    <div class="table-responsive">
+                        <table class="table rankings-table align-middle" id="rankings-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">University</th>
+                                    <th scope="col">Location</th>
+                                    <th scope="col">Type</th>
+                                    <th scope="col">
+                                        <a href="https://www.unirank.org/zm/ranking/" target="_blank" rel="noopener noreferrer">uniRank</a>
+                                    </th>
+                                    <th scope="col">
+                                        <a href="https://edurank.org/geo/zm/" target="_blank" rel="noopener noreferrer">EduRank</a>
+                                    </th>
+                                    <th scope="col">Focus</th>
+                                </tr>
+                            </thead>
+                            <tbody id="rankings-body">
+                                {% for uni in universities %}
+                                <tr>
+                                    <td data-label="University">
+                                        <div class="uni-identity">
+                                            {% if uni.logo_url %}
+                                            <img class="uni-logo"
+                                                 src="{{ uni.logo_url }}"
+                                                 alt=""
+                                                 width="40"
+                                                 height="40"
+                                                 loading="lazy">
+                                            {% endif %}
+                                            {% if uni.website %}
+                                            <a class="uni-name"
+                                               href="{{ uni.website }}"
+                                               target="_blank"
+                                               rel="noopener noreferrer">{{ uni.name }}</a>
+                                            {% else %}
+                                            <span class="uni-name">{{ uni.name }}</span>
+                                            {% endif %}
+                                        </div>
+                                    </td>
+                                    <td data-label="Location">{{ uni.location }}</td>
+                                    <td data-label="Type"><span class="uni-type">{{ uni.type }}</span></td>
+                                    <td data-label="uniRank">
+                                        {% if uni.unirank_rank %}
+                                        <span class="rank-num">#{{ uni.unirank_rank }}</span>
+                                        {% else %}
+                                        <span class="rank-empty">-</span>
+                                        {% endif %}
+                                    </td>
+                                    <td data-label="EduRank">
+                                        {% if uni.edurank_rank %}
+                                        <span class="rank-num is-alt">#{{ uni.edurank_rank }}</span>
+                                        {% else %}
+                                        <span class="rank-empty">-</span>
+                                        {% endif %}
+                                    </td>
+                                    <td data-label="Focus">
+                                        <span class="uni-focus-list">
+                                            {% for item in uni.focus %}
+                                            <span class="uni-focus">{{ item }}</span>
+                                            {% empty %}
+                                            <span class="rank-empty">-</span>
+                                            {% endfor %}
+                                        </span>
+                                    </td>
+                                </tr>
+                                {% empty %}
+                                <tr><td colspan="6">Rankings will load shortly…</td></tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>PathStep 2026. Recommendations are advisory; verify with institutions and HELSB.</p>
+            <nav class="footer-links" aria-label="Policies">
+                <a href="/helsb">HELSB checker</a>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+                <a href="/disclaimer">Disclaimer</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/js/app.js?v=chat-type"></script>
+</body>
+</html>

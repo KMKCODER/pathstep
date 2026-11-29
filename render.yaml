@@ -1,0 +1,32 @@
+# Render Blueprint - https://render.com/docs/blueprint-spec
+# Dashboard: New → Blueprint → connect this repo → apply.
+# SQLite is used (no managed Postgres). Free-tier disks are ephemeral -
+# the DB resets on redeploy; fine for demos / walkthroughs.
+
+services:
+  - type: web
+    name: pathstep
+    runtime: docker
+    plan: free
+    region: oregon
+    healthCheckPath: /api/health
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: false
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: "false"
+      - key: ALLOWED_HOSTS
+        value: ".onrender.com,localhost"
+      - key: SECURE_SSL_REDIRECT
+        value: "true"
+      # No DATABASE_URL → Django uses SQLite (db.sqlite3)
+      # RENDER_EXTERNAL_URL / RENDER_EXTERNAL_HOSTNAME are set by Render automatically
+      - key: OPENAI_API_KEY
+        sync: false   # set manually in Render dashboard (optional for RAG)
+      - key: OPENAI_MODEL
+        value: "gpt-4o-mini"
+      - key: EMBEDDING_MODEL
+        value: "text-embedding-3-small"

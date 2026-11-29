@@ -1,0 +1,282 @@
+{
+  "_comment": "Zambian university ranks for the rankings table. Optional logo_url serves /static/images/universities/…",
+  "sources": [
+    {
+      "id": "unirank",
+      "name": "uniRank",
+      "year": 2026,
+      "url": "https://www.unirank.org/zm/ranking/",
+      "note": "2026 Zambian University Ranking based on web metrics of accredited institutions."
+    },
+    {
+      "id": "edurank",
+      "name": "EduRank",
+      "year": 2026,
+      "url": "https://edurank.org/geo/zm/",
+      "note": "2026 Zambia ranking based on research outputs, non-academic prominence, and alumni influence."
+    }
+  ],
+  "universities": [
+    {
+      "name": "University of Zambia",
+      "short_name": "UNZA",
+      "location": "Lusaka",
+      "type": "Public",
+      "focus": [
+        "Medicine",
+        "Law",
+        "Engineering",
+        "Natural Sciences",
+        "Education"
+      ],
+      "unirank_rank": 1,
+      "edurank_rank": 1,
+      "notes": "Flagship public university; #1 on both uniRank and EduRank 2026.",
+      "website": "https://www.unza.zm",
+      "logo_url": "/static/images/universities/unza_logo.jpg"
+    },
+    {
+      "name": "The Copperbelt University",
+      "short_name": "CBU",
+      "location": "Kitwe",
+      "type": "Public",
+      "focus": [
+        "Engineering",
+        "Mining",
+        "Business",
+        "Built Environment",
+        "ICT"
+      ],
+      "unirank_rank": 2,
+      "edurank_rank": 2,
+      "notes": "#2 on both uniRank and EduRank 2026.",
+      "website": "https://www.cbu.ac.zm",
+      "logo_url": "/static/images/universities/cbu_logo.jpg"
+    },
+    {
+      "name": "Mulungushi University",
+      "short_name": "Mulungushi",
+      "location": "Kabwe",
+      "type": "Public",
+      "focus": [
+        "Business",
+        "Agriculture",
+        "Education",
+        "Social Sciences"
+      ],
+      "unirank_rank": 3,
+      "edurank_rank": 8,
+      "notes": "uniRank #3; EduRank #8 (2026).",
+      "website": "https://www.mu.ac.zm",
+      "logo_url": "/static/images/universities/mulungushi_logo.jpg"
+    },
+    {
+      "name": "University of Lusaka",
+      "short_name": "UNILUS",
+      "location": "Lusaka",
+      "type": "Private",
+      "focus": [
+        "Law",
+        "Business",
+        "ICT",
+        "Social Sciences"
+      ],
+      "unirank_rank": 4,
+      "edurank_rank": 3,
+      "notes": "uniRank #4; EduRank #3 (2026).",
+      "website": "https://www.unilus.ac.zm",
+      "logo_url": "/static/images/universities/unilus_logo.jpg"
+    },
+    {
+      "name": "Information and Communication University",
+      "short_name": "ICU",
+      "location": "Lusaka",
+      "type": "Private",
+      "focus": [
+        "ICT",
+        "Business",
+        "Communication"
+      ],
+      "unirank_rank": 5,
+      "edurank_rank": 5,
+      "notes": "#5 on both uniRank and EduRank 2026.",
+      "website": "https://www.icuzambia.net",
+      "logo_url": "/static/images/universities/icu_logo.jpg"
+    },
+    {
+      "name": "Northrise University",
+      "short_name": "Northrise",
+      "location": "Ndola",
+      "type": "Private",
+      "focus": [
+        "Business",
+        "ICT",
+        "Theology"
+      ],
+      "unirank_rank": 6,
+      "edurank_rank": 6,
+      "notes": "#6 on both uniRank and EduRank 2026.",
+      "website": "https://www.northriseuniversity.com",
+      "logo_url": "/static/images/universities/northrise_logo.png"
+    },
+    {
+      "name": "Mukuba University",
+      "short_name": "Mukuba",
+      "location": "Kitwe",
+      "type": "Public",
+      "focus": [
+        "Education",
+        "Sciences"
+      ],
+      "unirank_rank": 7,
+      "edurank_rank": 14,
+      "notes": "uniRank #7; EduRank #14 (2026).",
+      "website": "https://www.mukuba.edu.zm",
+      "logo_url": "/static/images/universities/mukuba_logo.png"
+    },
+    {
+      "name": "Lusaka Apex Medical University",
+      "short_name": "LAMU",
+      "location": "Lusaka",
+      "type": "Private",
+      "focus": [
+        "Medicine",
+        "Health Sciences"
+      ],
+      "unirank_rank": 8,
+      "edurank_rank": 10,
+      "notes": "uniRank #8; EduRank #10 (2026).",
+      "website": "https://www.lamu.edu.zm",
+      "logo_url": "/static/images/universities/lamu_logo.jpg"
+    },
+    {
+      "name": "Cavendish University Zambia",
+      "short_name": "Cavendish",
+      "location": "Lusaka",
+      "type": "Private",
+      "focus": [
+        "Business",
+        "Health Sciences",
+        "ICT",
+        "Law"
+      ],
+      "unirank_rank": 9,
+      "edurank_rank": 4,
+      "notes": "uniRank #9; EduRank #4 (2026).",
+      "website": "https://www.cavendishza.org",
+      "logo_url": "/static/images/universities/cavendish_logo.jpg"
+    },
+    {
+      "name": "Africa Christian University",
+      "short_name": "ACU",
+      "location": "Lusaka",
+      "type": "Private",
+      "focus": [
+        "Theology",
+        "Education",
+        "Business"
+      ],
+      "unirank_rank": 10,
+      "edurank_rank": 11,
+      "notes": "uniRank #10; EduRank #11 (2026).",
+      "website": "https://www.acu-zambia.edu.zm",
+      "logo_url": "/static/images/universities/acu_logo.png"
+    },
+    {
+      "name": "ZCAS University",
+      "short_name": "ZCAS",
+      "location": "Lusaka",
+      "type": "Private",
+      "focus": [
+        "Business",
+        "Accountancy",
+        "Finance"
+      ],
+      "unirank_rank": 11,
+      "edurank_rank": 12,
+      "notes": "uniRank #11; EduRank #12 (2026).",
+      "website": "https://www.zcas.edu.zm",
+      "logo_url": "/static/images/universities/zcas_logo.png"
+    },
+    {
+      "name": "Chalimbana University",
+      "short_name": "Chalimbana",
+      "location": "Lusaka",
+      "type": "Public",
+      "focus": [
+        "Education",
+        "Teacher Training"
+      ],
+      "unirank_rank": 12,
+      "edurank_rank": 28,
+      "notes": "uniRank #12; EduRank #28 (2026).",
+      "website": "https://www.chau.ac.zm",
+      "logo_url": "/static/images/universities/chalimbana_logo.png"
+    },
+    {
+      "name": "Kwame Nkrumah University",
+      "short_name": "KNU",
+      "location": "Kabwe",
+      "type": "Public",
+      "focus": [
+        "Education",
+        "Humanities",
+        "Social Sciences"
+      ],
+      "unirank_rank": 13,
+      "edurank_rank": 9,
+      "notes": "uniRank #13; EduRank #9 (2026).",
+      "website": "https://www.nkrumah.edu.zm",
+      "logo_url": "/static/images/universities/nkrumah_logo.jpg"
+    },
+    {
+      "name": "Rusangu University",
+      "short_name": "Rusangu",
+      "location": "Monze",
+      "type": "Private",
+      "focus": [
+        "Education",
+        "Theology",
+        "Business"
+      ],
+      "unirank_rank": 16,
+      "edurank_rank": 7,
+      "notes": "uniRank #16; EduRank #7 (2026).",
+      "website": "https://www.ru.edu.zm",
+      "logo_url": "/static/images/universities/rusangu_logo.png"
+    },
+    {
+      "name": "Levy Mwanawasa Medical University",
+      "short_name": "LMMU",
+      "location": "Lusaka",
+      "type": "Public",
+      "focus": [
+        "Medicine",
+        "Nursing",
+        "Pharmacy",
+        "Public Health"
+      ],
+      "unirank_rank": 20,
+      "edurank_rank": null,
+      "notes": "uniRank #20 (2026). Specialist public medical university.",
+      "website": "https://www.lmmu.ac.zm",
+      "logo_url": "/static/images/universities/lmmu_logo.png"
+    },
+    {
+      "name": "Kapasa Makasa University",
+      "short_name": "KMU",
+      "location": "Chinsali",
+      "type": "Public",
+      "focus": [
+        "Agriculture",
+        "Education",
+        "Development Studies"
+      ],
+      "unirank_rank": 36,
+      "edurank_rank": null,
+      "notes": "uniRank #36 (2026). Regional public university in northern Zambia.",
+      "website": "https://www.kmu.ac.zm",
+      "logo_url": "/static/images/universities/kmu_logo.jpg"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "name": "PathStep matching evaluation set",
+  "version": "1.0",
+  "n": 12,
+  "purpose": "Labeled Grade 12 profiles for Sprint 3 Top-5 accuracy, Precision@5, and Medicine/Engineering/Business tracks.",
+  "targets": {
+    "top5_accuracy": ">=90%",
+    "precision_at_5": ">=80%",
+    "sample_tracks": "3/3"
+  },
+  "items": [
+    {
+      "id": "MATCH-01",
+      "track": "medicine",
+      "grades": {
+        "English": 1,
+        "Mathematics": 2,
+        "Biology": 1,
+        "Chemistry": 1,
+        "Physics": 2
+      },
+      "expected_in_top5": ["Medical Doctor"],
+      "relevant": [
+        "Medical Doctor",
+        "Dentist",
+        "Clinical Officer",
+        "Pharmacist",
+        "Veterinary Doctor",
+        "Registered Nurse",
+        "Biomedical Scientist",
+        "Radiographer"
+      ]
+    },
+    {
+      "id": "MATCH-02",
+      "track": "engineering",
+      "grades": {
+        "English": 3,
+        "Mathematics": 2,
+        "Physics": 2,
+        "Chemistry": 3
+      },
+      "expected_in_top5": ["Civil Engineer", "Electrical Engineer", "Software Engineer", "Mining Engineer"],
+      "relevant": [
+        "Mining Engineer",
+        "Civil Engineer",
+        "Mechanical Engineer",
+        "Electrical Engineer",
+        "Software Engineer",
+        "Quantity Surveyor",
+        "Architect",
+        "Network Engineer"
+      ]
+    },
+    {
+      "id": "MATCH-03",
+      "track": "business",
+      "grades": {
+        "English": 4,
+        "Mathematics": 5,
+        "Accounts": 3,
+        "Commerce": 4,
+        "Economics": 4
+      },
+      "expected_in_top5": ["Accountant", "Business Manager", "Economist", "Auditor"],
+      "relevant": [
+        "Business Manager",
+        "Accountant",
+        "Auditor",
+        "Economist",
+        "Banker",
+        "Human Resource Manager",
+        "Teacher (Secondary)",
+        "Primary Teacher"
+      ]
+    },
+    {
+      "id": "MATCH-04",
+      "track": null,
+      "grades": {
+        "English": 3,
+        "Biology": 3,
+        "Chemistry": 4,
+        "Mathematics": 5,
+        "Science": 4
+      },
+      "expected_in_top5": ["Registered Nurse"],
+      "relevant": [
+        "Registered Nurse",
+        "Radiographer",
+        "Physiotherapist",
+        "Environmental Health Officer",
+        "Clinical Officer",
+        "Agricultural Officer"
+      ]
+    },
+    {
+      "id": "MATCH-05",
+      "track": null,
+      "grades": {
+        "English": 2,
+        "History": 2,
+        "Civic Education": 3,
+        "Mathematics": 5
+      },
+      "expected_in_top5": ["Lawyer"],
+      "relevant": [
+        "Lawyer",
+        "Human Resource Manager",
+        "Journalist",
+        "Teacher (Secondary)",
+        "Primary Teacher",
+        "Social Worker"
+      ]
+    },
+    {
+      "id": "MATCH-06",
+      "track": null,
+      "grades": {
+        "English": 3,
+        "Biology": 3,
+        "Chemistry": 4,
+        "Mathematics": 4,
+        "Agricultural Science": 3
+      },
+      "expected_in_top5": ["Agricultural Officer", "Agribusiness Manager"],
+      "relevant": [
+        "Agricultural Officer",
+        "Agribusiness Manager",
+        "Environmental Health Officer",
+        "Veterinary Doctor",
+        "Registered Nurse"
+      ]
+    },
+    {
+      "id": "MATCH-07",
+      "track": null,
+      "grades": {
+        "English": 3,
+        "Mathematics": 2,
+        "Computer Studies": 2,
+        "Physics": 4
+      },
+      "expected_in_top5": ["Software Engineer", "Information Technology Specialist"],
+      "relevant": [
+        "Software Engineer",
+        "Information Technology Specialist",
+        "IT Support Specialist",
+        "Network Engineer",
+        "Cyber Security Specialist",
+        "Data Analyst"
+      ]
+    },
+    {
+      "id": "MATCH-08",
+      "track": null,
+      "grades": {
+        "English": 3,
+        "Mathematics": 2,
+        "Physics": 2,
+        "Chemistry": 3,
+        "Science": 3
+      },
+      "expected_in_top5": ["Mining Engineer", "Civil Engineer"],
+      "relevant": [
+        "Mining Engineer",
+        "Civil Engineer",
+        "Mechanical Engineer",
+        "Electrical Engineer",
+        "Biomedical Scientist",
+        "Radiographer"
+      ]
+    },
+    {
+      "id": "MATCH-09",
+      "track": null,
+      "grades": {
+        "English": 3,
+        "Mathematics": 4,
+        "History": 3,
+        "Civic Education": 3
+      },
+      "expected_in_top5": ["Teacher (Secondary)", "Primary Teacher"],
+      "relevant": [
+        "Teacher (Secondary)",
+        "Primary Teacher",
+        "Lawyer",
+        "Human Resource Manager",
+        "Journalist",
+        "Social Worker"
+      ]
+    },
+    {
+      "id": "MATCH-10",
+      "track": null,
+      "grades": {
+        "English": 6,
+        "Mathematics": 6,
+        "Biology": 7,
+        "Chemistry": 7,
+        "Civic Education": 5
+      },
+      "expected_in_top5": ["Primary Teacher", "Human Resource Manager"],
+      "relevant": [
+        "Primary Teacher",
+        "Human Resource Manager",
+        "Journalist",
+        "Registered Nurse",
+        "Teacher (Secondary)",
+        "Social Worker"
+      ]
+    },
+    {
+      "id": "MATCH-11",
+      "track": null,
+      "grades": {
+        "English": 2,
+        "Mathematics": 3,
+        "Science": 2,
+        "Biology": 4
+      },
+      "expected_in_top5": ["Registered Nurse", "Environmental Health Officer"],
+      "relevant": [
+        "Registered Nurse",
+        "Radiographer",
+        "Agricultural Officer",
+        "Environmental Health Officer",
+        "Software Engineer",
+        "Clinical Officer"
+      ]
+    },
+    {
+      "id": "MATCH-12",
+      "track": null,
+      "grades": {
+        "Eng": 1,
+        "Maths": 2,
+        "Bio": 1,
+        "Chem": 1,
+        "Phy": 2
+      },
+      "expected_in_top5": ["Medical Doctor"],
+      "relevant": [
+        "Medical Doctor",
+        "Dentist",
+        "Clinical Officer",
+        "Pharmacist",
+        "Veterinary Doctor"
+      ]
+    }
+  ]
+}
